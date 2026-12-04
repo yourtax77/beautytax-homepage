@@ -8,3 +8,6 @@
 *.log
 .DS_Store
 Thumbs.db
+
+# 내부 점검 메모 — 올리지 않음
+광고점검_*.md
